@@ -1,0 +1,1001 @@
+[zvp 10711] [fb] syms: view_exec=0x179970c5 mgr_exec=0x677e005 plist_add=0x6ede40f pb=0x179b1f17
+[zvp 11287] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12050] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12054] [wake] on_resume file_share
+[zvp 12057] [wake] on_resume lut
+[zvp 12063] [wake] on_resume color_cal
+[zvp 12068] [wake] on_resume done
+[zvp 12074] [wake] lut restore begin hold=1
+[zvp 12077] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 14907] 开机看门狗已解除: 插件已稳定运行 5344ms
+[zvp 15254] [wake] preview retry begin left=6
+[zvp 15263] [wake] preview retry end rc=0
+[zvp 16575] [wake] sound rebuild begin (boottime)
+[zvp 16581] [wake] sound rebuild end prepared=0
+[zvp 124414] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 124418] [wake] on_resume file_share
+[zvp 124421] [wake] on_resume lut
+[zvp 124425] [wake] on_resume color_cal
+[zvp 124493] [wake] on_resume done
+[zvp 124497] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 124500] [wake] on_resume file_share
+[zvp 124504] [wake] on_resume lut
+[zvp 124507] [wake] on_resume color_cal
+[zvp 124512] [wake] on_resume done
+[zvp 124517] [wake] lut restore begin hold=1
+[zvp 124523] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 127517] [wake] preview retry begin left=6
+[zvp 127527] [wake] preview retry end rc=0
+[zvp 190864] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 190868] [wake] on_resume file_share
+[zvp 190877] [wake] on_resume lut
+[zvp 190880] [wake] on_resume color_cal
+[zvp 190953] [wake] on_resume done
+[zvp 190958] [wake] lut restore begin hold=1
+[zvp 190961] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 195466] [wake] preview retry begin left=6
+[zvp 195472] [wake] preview retry end rc=-1
+[zvp 196981] [wake] preview retry begin left=5
+[zvp 196995] [wake] preview retry end rc=0
+[zvp 235386] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 235390] [wake] on_resume file_share
+[zvp 235394] [wake] on_resume lut
+[zvp 235397] [wake] on_resume color_cal
+[zvp 235467] [wake] on_resume done
+[zvp 235473] [wake] lut restore begin hold=1
+[zvp 235477] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 10917] [fb] syms: view_exec=0x172130c5 mgr_exec=0x66f8005 plist_add=0x6e5840f pb=0x1722df17
+[zvp 11220] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 11963] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 11968] [wake] on_resume file_share
+[zvp 11970] [wake] on_resume lut
+[zvp 11975] [wake] on_resume color_cal
+[zvp 11980] [wake] on_resume done
+[zvp 11984] [wake] lut restore begin hold=1
+[zvp 11988] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 14739] 开机看门狗已解除: 插件已稳定运行 5199ms
+[zvp 15135] [wake] preview retry begin left=6
+[zvp 15145] [wake] preview retry end rc=0
+[zvp 16517] [wake] sound rebuild begin (boottime)
+[zvp 16526] [wake] sound rebuild end prepared=0
+[zvp 81132] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 81140] [wake] on_resume file_share
+[zvp 81145] [wake] on_resume lut
+[zvp 81148] [wake] on_resume color_cal
+[zvp 81161] [wake] on_resume done
+[zvp 81163] [wake] lut restore begin hold=1
+[zvp 81167] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 85858] [wake] preview retry begin left=6
+[zvp 85866] [wake] preview retry end rc=-1
+[zvp 87355] [wake] preview retry begin left=5
+[zvp 87369] [wake] preview retry end rc=0
+[zvp 1492378] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 1492382] [wake] on_resume file_share
+[zvp 1492391] [wake] on_resume lut
+[zvp 1492394] [wake] on_resume color_cal
+[zvp 1492462] [wake] on_resume done
+[zvp 1492467] [wake] lut restore begin hold=1
+[zvp 1492472] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 1495319] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 1495330] [wake] on_resume file_share
+[zvp 1495335] [wake] on_resume lut
+[zvp 1495337] [wake] on_resume color_cal
+[zvp 1495412] [wake] on_resume done
+[zvp 1495418] [wake] lut restore begin hold=1
+[zvp 1495421] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 1500105] [wake] sound rebuild begin (power_key)
+[zvp 1500112] [wake] sound rebuild end prepared=0
+[zvp 1500125] [wake] preview retry begin left=6
+[zvp 1500131] [wake] preview retry end rc=-1
+[zvp 1501612] [wake] preview retry begin left=5
+[zvp 1501623] [wake] preview retry end rc=0
+[zvp 2725989] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 2726003] [wake] on_resume file_share
+[zvp 2726012] [wake] on_resume lut
+[zvp 2726019] [wake] on_resume color_cal
+[zvp 2726099] [wake] on_resume done
+[zvp 2726103] [wake] lut restore begin hold=1
+[zvp 2726107] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 2729005] [wake] preview retry begin left=6
+[zvp 2729025] [wake] preview retry end rc=0
+[zvp 5526070] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 5526081] [wake] on_resume file_share
+[zvp 5526100] [wake] on_resume lut
+[zvp 5526103] [wake] on_resume color_cal
+[zvp 5526168] [wake] on_resume done
+[zvp 5526172] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 5526175] [wake] on_resume file_share
+[zvp 5526178] [wake] on_resume lut
+[zvp 5526182] [wake] on_resume color_cal
+[zvp 5526185] [wake] on_resume done
+[zvp 5526193] [wake] lut restore begin hold=1
+[zvp 5526197] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 5529192] [wake] preview retry begin left=6
+[zvp 5529204] [wake] preview retry end rc=-1
+[zvp 5530867] [wake] preview retry begin left=5
+[zvp 5530876] [wake] preview retry end rc=-1
+[zvp 5532401] [wake] preview retry begin left=4
+[zvp 5532420] [wake] preview retry end rc=0
+[zvp 5809623] [wake] sound rebuild begin (audio_res)
+[zvp 5809658] [wake] sound rebuild end prepared=0
+[zvp 5869622] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 5869625] [wake] on_resume file_share
+[zvp 5869628] [wake] on_resume lut
+[zvp 5869633] [wake] on_resume color_cal
+[zvp 5869698] [wake] on_resume done
+[zvp 5869703] [wake] lut restore begin hold=1
+[zvp 5869708] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 5872641] [wake] preview retry begin left=6
+[zvp 5872670] [wake] preview retry end rc=-1
+[zvp 11220] [fb] syms: view_exec=0x16f120c5 mgr_exec=0x6648005 plist_add=0x6da840f pb=0x16f2cf17
+[zvp 11812] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12652] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12659] [wake] on_resume file_share
+[zvp 12662] [wake] on_resume lut
+[zvp 12667] [wake] on_resume color_cal
+[zvp 12674] [wake] on_resume done
+[zvp 12681] [wake] lut restore begin hold=1
+[zvp 12688] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15608] 开机看门狗已解除: 插件已稳定运行 5566ms
+[zvp 15662] [wake] preview retry begin left=6
+[zvp 15673] [wake] preview retry end rc=0
+[zvp 17188] [wake] sound rebuild begin (boottime)
+[zvp 17201] [wake] sound rebuild end prepared=0
+[zvp 133697] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 133709] [wake] on_resume file_share
+[zvp 133714] [wake] on_resume lut
+[zvp 133720] [wake] on_resume color_cal
+[zvp 133732] [wake] on_resume done
+[zvp 133736] [wake] lut restore begin hold=1
+[zvp 133742] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 138387] [wake] preview retry begin left=6
+[zvp 138419] [wake] preview retry end rc=-1
+[zvp 139878] [wake] preview retry begin left=5
+[zvp 139888] [wake] preview retry end rc=0
+[zvp 11352] [fb] syms: view_exec=0x16dde0c5 mgr_exec=0x6a30005 plist_add=0x719040f pb=0x16df8f17
+[zvp 11676] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12507] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12518] [wake] on_resume file_share
+[zvp 12529] [wake] on_resume lut
+[zvp 12546] [wake] on_resume color_cal
+[zvp 12551] [wake] on_resume done
+[zvp 12557] [wake] lut restore begin hold=1
+[zvp 12561] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15404] 开机看门狗已解除: 插件已稳定运行 5493ms
+[zvp 15795] [wake] preview retry begin left=6
+[zvp 15811] [wake] preview retry end rc=0
+[zvp 17034] [wake] sound rebuild begin (boottime)
+[zvp 17043] [wake] sound rebuild end prepared=0
+[zvp 119110] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 119114] [wake] on_resume file_share
+[zvp 119123] [wake] on_resume lut
+[zvp 119127] [wake] on_resume color_cal
+[zvp 119136] [wake] on_resume done
+[zvp 119139] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 119143] [wake] on_resume file_share
+[zvp 119147] [wake] on_resume lut
+[zvp 119150] [wake] on_resume color_cal
+[zvp 119158] [wake] on_resume done
+[zvp 119170] [wake] lut restore begin hold=1
+[zvp 119174] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 122144] [wake] preview retry begin left=6
+[zvp 122206] [wake] preview retry end rc=-1
+[zvp 123908] [wake] preview retry begin left=5
+[zvp 123931] [wake] preview retry end rc=-1
+[zvp 125431] [wake] preview retry begin left=4
+[zvp 125439] [wake] preview retry end rc=0
+[zvp 304336] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 304341] [wake] on_resume file_share
+[zvp 304345] [wake] on_resume lut
+[zvp 304349] [wake] on_resume color_cal
+[zvp 304423] [wake] on_resume done
+[zvp 304436] [wake] lut restore begin hold=1
+[zvp 304441] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 307287] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 307292] [wake] on_resume file_share
+[zvp 307295] [wake] on_resume lut
+[zvp 307299] [wake] on_resume color_cal
+[zvp 307367] [wake] on_resume done
+[zvp 307371] [wake] lut restore begin hold=1
+[zvp 307375] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 11049] [fb] syms: view_exec=0x16de90c5 mgr_exec=0x6837005 plist_add=0x6f9740f pb=0x16e03f17
+[zvp 11614] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12404] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12409] [wake] on_resume file_share
+[zvp 12412] [wake] on_resume lut
+[zvp 12415] [wake] on_resume color_cal
+[zvp 12424] [wake] on_resume done
+[zvp 12427] [wake] lut restore begin hold=1
+[zvp 12433] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15392] 开机看门狗已解除: 插件已稳定运行 5554ms
+[zvp 15419] [wake] preview retry begin left=6
+[zvp 15436] [wake] preview retry end rc=0
+[zvp 16952] [wake] sound rebuild begin (boottime)
+[zvp 16966] [wake] sound rebuild end prepared=0
+[zvp 278076] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 278086] [wake] on_resume file_share
+[zvp 278090] [wake] on_resume lut
+[zvp 278093] [wake] on_resume color_cal
+[zvp 278164] [wake] on_resume done
+[zvp 278167] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 278176] [wake] on_resume file_share
+[zvp 278182] [wake] on_resume lut
+[zvp 278186] [wake] on_resume color_cal
+[zvp 278192] [wake] on_resume done
+[zvp 278197] [wake] lut restore begin hold=1
+[zvp 278204] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 281168] [wake] preview retry begin left=6
+[zvp 281176] [wake] preview retry end rc=0
+[zvp 405473] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 405476] [wake] on_resume file_share
+[zvp 405482] [wake] on_resume lut
+[zvp 405487] [wake] on_resume color_cal
+[zvp 405557] [wake] on_resume done
+[zvp 405561] [wake] lut restore begin hold=1
+[zvp 405566] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 408034] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 408040] [wake] on_resume file_share
+[zvp 408045] [wake] on_resume lut
+[zvp 408049] [wake] on_resume color_cal
+[zvp 408123] [wake] on_resume done
+[zvp 408126] [wake] lut restore begin hold=1
+[zvp 408129] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 10782] [fb] syms: view_exec=0x16ffc0c5 mgr_exec=0x66b2005 plist_add=0x6e1240f pb=0x17016f17
+[zvp 11325] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12170] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12176] [wake] on_resume file_share
+[zvp 12182] [wake] on_resume lut
+[zvp 12186] [wake] on_resume color_cal
+[zvp 12194] [wake] on_resume done
+[zvp 12197] [wake] lut restore begin hold=1
+[zvp 12201] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 14611] 开机看门狗已解除: 插件已稳定运行 5047ms
+[zvp 15385] [wake] preview retry begin left=6
+[zvp 15393] [wake] preview retry end rc=0
+[zvp 16724] [wake] sound rebuild begin (boottime)
+[zvp 16731] [wake] sound rebuild end prepared=0
+[zvp 130662] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 130673] [wake] on_resume file_share
+[zvp 130676] [wake] on_resume lut
+[zvp 130680] [wake] on_resume color_cal
+[zvp 130756] [wake] on_resume done
+[zvp 130759] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 130762] [wake] on_resume file_share
+[zvp 130766] [wake] on_resume lut
+[zvp 130771] [wake] on_resume color_cal
+[zvp 130776] [wake] on_resume done
+[zvp 130781] [wake] lut restore begin hold=1
+[zvp 130786] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 133811] [wake] preview retry begin left=6
+[zvp 133824] [wake] preview retry end rc=0
+[zvp 141938] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 141943] [wake] on_resume file_share
+[zvp 141949] [wake] on_resume lut
+[zvp 141953] [wake] on_resume color_cal
+[zvp 142025] [wake] on_resume done
+[zvp 142029] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 142033] [wake] on_resume file_share
+[zvp 142036] [wake] on_resume lut
+[zvp 142040] [wake] on_resume color_cal
+[zvp 142046] [wake] on_resume done
+[zvp 142050] [wake] lut restore begin hold=1
+[zvp 142056] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 145066] [wake] preview retry begin left=6
+[zvp 145078] [wake] preview retry end rc=0
+[zvp 11227] [fb] syms: view_exec=0x16ce70c5 mgr_exec=0x6875005 plist_add=0x6fd540f pb=0x16d01f17
+[zvp 11773] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12555] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12565] [wake] on_resume file_share
+[zvp 12568] [wake] on_resume lut
+[zvp 12573] [wake] on_resume color_cal
+[zvp 12577] [wake] on_resume done
+[zvp 12586] [wake] lut restore begin hold=1
+[zvp 12589] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15566] 开机看门狗已解除: 插件已稳定运行 5603ms
+[zvp 15593] [wake] preview retry begin left=6
+[zvp 15603] [wake] preview retry end rc=0
+[zvp 17112] [wake] sound rebuild begin (boottime)
+[zvp 17118] [wake] sound rebuild end prepared=0
+[zvp 119118] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 119122] [wake] on_resume file_share
+[zvp 119125] [wake] on_resume lut
+[zvp 119128] [wake] on_resume color_cal
+[zvp 119131] [wake] on_resume done
+[zvp 119138] [wake] lut restore begin hold=1
+[zvp 119143] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 121508] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 121513] [wake] on_resume file_share
+[zvp 121519] [wake] on_resume lut
+[zvp 121524] [wake] on_resume color_cal
+[zvp 121536] [wake] on_resume done
+[zvp 121540] [wake] lut restore begin hold=1
+[zvp 121544] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 124814] [wake] preview retry begin left=6
+[zvp 124826] [wake] preview retry end rc=-1
+[zvp 126324] [wake] preview retry begin left=5
+[zvp 126332] [wake] preview retry end rc=0
+[zvp 283667] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 283672] [wake] on_resume file_share
+[zvp 283676] [wake] on_resume lut
+[zvp 283681] [wake] on_resume color_cal
+[zvp 283752] [wake] on_resume done
+[zvp 283758] [wake] lut restore begin hold=1
+[zvp 283764] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 286674] [wake] preview retry begin left=6
+[zvp 286680] [wake] preview retry end rc=-1
+[zvp 287525] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 287531] [wake] on_resume file_share
+[zvp 287534] [wake] on_resume lut
+[zvp 287540] [wake] on_resume color_cal
+[zvp 287619] [wake] on_resume done
+[zvp 287622] [wake] lut restore begin hold=1
+[zvp 287626] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 11078] [fb] syms: view_exec=0x16cf20c5 mgr_exec=0x6793005 plist_add=0x6ef340f pb=0x16d0cf17
+[zvp 11634] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12418] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12424] [wake] on_resume file_share
+[zvp 12428] [wake] on_resume lut
+[zvp 12433] [wake] on_resume color_cal
+[zvp 12438] [wake] on_resume done
+[zvp 12444] [wake] lut restore begin hold=1
+[zvp 12448] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15417] 开机看门狗已解除: 插件已稳定运行 5578ms
+[zvp 15448] [wake] preview retry begin left=6
+[zvp 15462] [wake] preview retry end rc=0
+[zvp 17113] [wake] sound rebuild begin (boottime)
+[zvp 17119] [wake] sound rebuild end prepared=0
+[zvp 110314] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 110317] [wake] on_resume file_share
+[zvp 110322] [wake] on_resume lut
+[zvp 110327] [wake] on_resume color_cal
+[zvp 110406] [wake] on_resume done
+[zvp 110411] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 110416] [wake] on_resume file_share
+[zvp 110420] [wake] on_resume lut
+[zvp 110423] [wake] on_resume color_cal
+[zvp 110434] [wake] on_resume done
+[zvp 110453] [wake] lut restore begin hold=1
+[zvp 110458] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 113419] [wake] preview retry begin left=6
+[zvp 113427] [wake] preview retry end rc=0
+[zvp 229190] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 229196] [wake] on_resume file_share
+[zvp 229199] [wake] on_resume lut
+[zvp 229201] [wake] on_resume color_cal
+[zvp 229271] [wake] on_resume done
+[zvp 229277] [wake] lut restore begin hold=1
+[zvp 229281] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 234686] [wake] preview retry begin left=6
+[zvp 234698] [wake] preview retry end rc=0
+[zvp 258637] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 258640] [wake] on_resume file_share
+[zvp 258642] [wake] on_resume lut
+[zvp 258646] [wake] on_resume color_cal
+[zvp 258711] [wake] on_resume done
+[zvp 258718] [wake] lut restore begin hold=1
+[zvp 258721] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 259405] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 259409] [wake] on_resume file_share
+[zvp 259413] [wake] on_resume lut
+[zvp 259418] [wake] on_resume color_cal
+[zvp 259424] [wake] on_resume done
+[zvp 259427] [wake] lut restore begin hold=1
+[zvp 259431] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 264281] [wake] preview retry begin left=6
+[zvp 264289] [wake] preview retry end rc=-1
+[zvp 265790] [wake] preview retry begin left=5
+[zvp 265801] [wake] preview retry end rc=0
+[zvp 330952] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 330955] [wake] on_resume file_share
+[zvp 330958] [wake] on_resume lut
+[zvp 330964] [wake] on_resume color_cal
+[zvp 331031] [wake] on_resume done
+[zvp 331034] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 331037] [wake] on_resume file_share
+[zvp 331040] [wake] on_resume lut
+[zvp 331044] [wake] on_resume color_cal
+[zvp 331047] [wake] on_resume done
+[zvp 331052] [wake] lut restore begin hold=1
+[zvp 331055] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 334528] [wake] preview retry begin left=6
+[zvp 334538] [wake] preview retry end rc=-1
+[zvp 336066] [wake] preview retry begin left=5
+[zvp 336074] [wake] preview retry end rc=0
+[zvp 686724] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 686728] [wake] on_resume file_share
+[zvp 686730] [wake] on_resume lut
+[zvp 686733] [wake] on_resume color_cal
+[zvp 686798] [wake] on_resume done
+[zvp 686802] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 686805] [wake] on_resume file_share
+[zvp 686809] [wake] on_resume lut
+[zvp 686812] [wake] on_resume color_cal
+[zvp 686815] [wake] on_resume done
+[zvp 686820] [wake] lut restore begin hold=1
+[zvp 686825] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 690290] [wake] preview retry begin left=6
+[zvp 690301] [wake] preview retry end rc=-1
+[zvp 691842] [wake] preview retry begin left=5
+[zvp 691852] [wake] preview retry end rc=0
+[zvp 702607] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 702611] [wake] on_resume file_share
+[zvp 702614] [wake] on_resume lut
+[zvp 702616] [wake] on_resume color_cal
+[zvp 702680] [wake] on_resume done
+[zvp 702687] [wake] lut restore begin hold=1
+[zvp 702692] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 705643] [wake] preview retry begin left=6
+[zvp 705651] [wake] preview retry end rc=-1
+[zvp 707369] [wake] preview retry begin left=5
+[zvp 707375] [wake] preview retry end rc=-1
+[zvp 708883] [wake] preview retry begin left=4
+[zvp 708893] [wake] preview retry end rc=0
+[zvp 908820] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 908824] [wake] on_resume file_share
+[zvp 908828] [wake] on_resume lut
+[zvp 908831] [wake] on_resume color_cal
+[zvp 908898] [wake] on_resume done
+[zvp 908901] [wake] lut restore begin hold=1
+[zvp 908907] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 913786] [wake] preview retry begin left=6
+[zvp 913791] [wake] preview retry end rc=-1
+[zvp 915218] [wake] preview retry begin left=5
+[zvp 915231] [wake] preview retry end rc=0
+[zvp 998092] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 998097] [wake] on_resume file_share
+[zvp 998101] [wake] on_resume lut
+[zvp 998105] [wake] on_resume color_cal
+[zvp 998173] [wake] on_resume done
+[zvp 998179] [wake] lut restore begin hold=1
+[zvp 998183] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 1002920] [wake] preview retry begin left=6
+[zvp 1002926] [wake] preview retry end rc=-1
+[zvp 1004411] [wake] preview retry begin left=5
+[zvp 1004434] [wake] preview retry end rc=0
+[zvp 1023415] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 1023418] [wake] on_resume file_share
+[zvp 1023423] [wake] on_resume lut
+[zvp 1023427] [wake] on_resume color_cal
+[zvp 1023491] [wake] on_resume done
+[zvp 1023495] [wake] lut restore begin hold=1
+[zvp 1023498] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 1024964] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 1024968] [wake] on_resume file_share
+[zvp 1024971] [wake] on_resume lut
+[zvp 1024974] [wake] on_resume color_cal
+[zvp 1024979] [wake] on_resume done
+[zvp 1024982] [wake] lut restore begin hold=1
+[zvp 1024988] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 1030481] [wake] preview retry begin left=6
+[zvp 1030496] [wake] preview retry end rc=-1
+[zvp 1031841] [wake] preview retry begin left=5
+[zvp 1031850] [wake] preview retry end rc=0
+[zvp 11548] [fb] syms: view_exec=0x173810c5 mgr_exec=0x6880005 plist_add=0x6fe040f pb=0x1739bf17
+[zvp 12142] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 13021] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 13026] [wake] on_resume file_share
+[zvp 13029] [wake] on_resume lut
+[zvp 13040] [wake] on_resume color_cal
+[zvp 13044] [wake] on_resume done
+[zvp 13050] [wake] lut restore begin hold=1
+[zvp 13056] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 18183] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 18186] [wake] on_resume file_share
+[zvp 18189] [wake] on_resume lut
+[zvp 18192] [wake] on_resume color_cal
+[zvp 18208] [wake] on_resume done
+[zvp 18211] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 18214] [wake] on_resume file_share
+[zvp 18218] [wake] on_resume lut
+[zvp 18221] [wake] on_resume color_cal
+[zvp 18228] [wake] on_resume done
+[zvp 18238] 开机看门狗已解除: 插件已稳定运行 7839ms
+[zvp 18254] [wake] lut restore begin hold=1
+[zvp 18258] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 21407] [wake] preview retry begin left=6
+[zvp 21426] [wake] preview retry end rc=-1
+[zvp 22987] [wake] sound rebuild begin (power_key+boottime+ui_gap)
+[zvp 23007] [wake] sound rebuild end prepared=0
+[zvp 23012] [wake] preview retry begin left=5
+[zvp 23025] [wake] preview retry end rc=0
+[zvp 76296] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 76302] [wake] on_resume file_share
+[zvp 76304] [wake] on_resume lut
+[zvp 76307] [wake] on_resume color_cal
+[zvp 76312] [wake] on_resume done
+[zvp 76316] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 76320] [wake] on_resume file_share
+[zvp 76322] [wake] on_resume lut
+[zvp 76326] [wake] on_resume color_cal
+[zvp 76329] [wake] on_resume done
+[zvp 76335] [wake] lut restore begin hold=1
+[zvp 76339] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 79766] [wake] preview retry begin left=6
+[zvp 79776] [wake] preview retry end rc=-1
+[zvp 81359] [wake] preview retry begin left=5
+[zvp 81369] [wake] preview retry end rc=0
+[zvp 143207] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 143211] [wake] on_resume file_share
+[zvp 143214] [wake] on_resume lut
+[zvp 143217] [wake] on_resume color_cal
+[zvp 143282] [wake] on_resume done
+[zvp 143289] [wake] lut restore begin hold=1
+[zvp 143292] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 146799] [wake] preview retry begin left=6
+[zvp 146809] [wake] preview retry end rc=-1
+[zvp 148390] [wake] preview retry begin left=5
+[zvp 148400] [wake] preview retry end rc=0
+[zvp 11327] [fb] syms: view_exec=0x171d40c5 mgr_exec=0x69ad005 plist_add=0x710d40f pb=0x171eef17
+[zvp 11652] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12407] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12411] [wake] on_resume file_share
+[zvp 12416] [wake] on_resume lut
+[zvp 12419] [wake] on_resume color_cal
+[zvp 12424] [wake] on_resume done
+[zvp 12427] [wake] lut restore begin hold=1
+[zvp 12432] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15367] 开机看门狗已解除: 插件已稳定运行 5500ms
+[zvp 15461] [wake] preview retry begin left=6
+[zvp 15470] [wake] preview retry end rc=0
+[zvp 17002] [wake] sound rebuild begin (boottime)
+[zvp 17009] [wake] sound rebuild end prepared=0
+[zvp 94102] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 94105] [wake] on_resume file_share
+[zvp 94108] [wake] on_resume lut
+[zvp 94112] [wake] on_resume color_cal
+[zvp 94122] [wake] on_resume done
+[zvp 94125] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 94128] [wake] on_resume file_share
+[zvp 94133] [wake] on_resume lut
+[zvp 94136] [wake] on_resume color_cal
+[zvp 94152] [wake] on_resume done
+[zvp 94161] [wake] lut restore begin hold=1
+[zvp 94164] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 11551] [fb] syms: view_exec=0x172740c5 mgr_exec=0x680d005 plist_add=0x6f6d40f pb=0x1728ef17
+[zvp 11873] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12709] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12715] [wake] on_resume file_share
+[zvp 12721] [wake] on_resume lut
+[zvp 12725] [wake] on_resume color_cal
+[zvp 12731] [wake] on_resume done
+[zvp 12736] [wake] lut restore begin hold=1
+[zvp 12742] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15628] 开机看门狗已解除: 插件已稳定运行 5357ms
+[zvp 15722] [wake] preview retry begin left=6
+[zvp 15734] [wake] preview retry end rc=0
+[zvp 17245] [wake] sound rebuild begin (boottime)
+[zvp 17253] [wake] sound rebuild end prepared=0
+[zvp 204781] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 204786] [wake] on_resume file_share
+[zvp 204789] [wake] on_resume lut
+[zvp 204791] [wake] on_resume color_cal
+[zvp 204809] [wake] on_resume done
+[zvp 204812] [wake] lut restore begin hold=1
+[zvp 204816] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 209721] [wake] preview retry begin left=6
+[zvp 209726] [wake] preview retry end rc=-1
+[zvp 211267] [wake] preview retry begin left=5
+[zvp 211282] [wake] preview retry end rc=0
+[zvp 11108] [fb] syms: view_exec=0x170610c5 mgr_exec=0x6988005 plist_add=0x70e840f pb=0x1707bf17
+[zvp 11687] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12460] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12467] [wake] on_resume file_share
+[zvp 12470] [wake] on_resume lut
+[zvp 12474] [wake] on_resume color_cal
+[zvp 12478] [wake] on_resume done
+[zvp 12485] [wake] lut restore begin hold=1
+[zvp 12489] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15467] 开机看门狗已解除: 插件已稳定运行 5543ms
+[zvp 15518] [wake] preview retry begin left=6
+[zvp 15529] [wake] preview retry end rc=0
+[zvp 17035] [wake] sound rebuild begin (boottime)
+[zvp 17042] [wake] sound rebuild end prepared=0
+[zvp 76491] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 76494] [wake] on_resume file_share
+[zvp 76505] [wake] on_resume lut
+[zvp 76508] [wake] on_resume color_cal
+[zvp 76518] [wake] on_resume done
+[zvp 76522] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 76525] [wake] on_resume file_share
+[zvp 76529] [wake] on_resume lut
+[zvp 76532] [wake] on_resume color_cal
+[zvp 76539] [wake] on_resume done
+[zvp 76548] [wake] lut restore begin hold=1
+[zvp 76552] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 10753] [fb] syms: view_exec=0x16d8b0c5 mgr_exec=0x68a0005 plist_add=0x700040f pb=0x16da5f17
+[zvp 11250] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 15699] 开机看门狗已解除: 插件已稳定运行 5001ms
+[zvp 64574] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 64579] [wake] on_resume file_share
+[zvp 64588] [wake] on_resume lut
+[zvp 64592] [wake] on_resume color_cal
+[zvp 64596] [wake] on_resume done
+[zvp 64602] [wake] lut restore begin hold=1
+[zvp 64606] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 67586] [wake] preview retry begin left=6
+[zvp 67591] [wake] preview retry end rc=-1
+[zvp 68504] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 68508] [wake] on_resume file_share
+[zvp 68511] [wake] on_resume lut
+[zvp 68514] [wake] on_resume color_cal
+[zvp 68530] [wake] on_resume done
+[zvp 68533] [wake] lut restore begin hold=1
+[zvp 68537] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 71521] [wake] preview retry begin left=6
+[zvp 71528] [wake] preview retry end rc=-1
+[zvp 73023] [wake] sound rebuild begin (power_key)
+[zvp 73029] [wake] sound rebuild end prepared=0
+[zvp 73032] [wake] preview retry begin left=5
+[zvp 73035] [wake] preview retry end rc=-1
+[zvp 74523] [wake] preview retry begin left=4
+[zvp 74530] [wake] preview retry end rc=-1
+[zvp 76062] [wake] preview retry begin left=3
+[zvp 76066] [wake] preview retry end rc=-1
+[zvp 78956] [wake] preview retry begin left=2
+[zvp 78964] [wake] preview retry end rc=-1
+[zvp 80472] [wake] preview retry begin left=1
+[zvp 80486] [wake] preview retry end rc=0
+[zvp 85397] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 85401] [wake] on_resume file_share
+[zvp 85404] [wake] on_resume lut
+[zvp 85407] [wake] on_resume color_cal
+[zvp 85479] [wake] on_resume done
+[zvp 85484] [wake] lut restore begin hold=1
+[zvp 85488] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 88401] [wake] preview retry begin left=6
+[zvp 88441] [wake] preview retry end rc=-1
+[zvp 11000] [fb] syms: view_exec=0x172380c5 mgr_exec=0x685d005 plist_add=0x6fbd40f pb=0x17252f17
+[zvp 11300] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12034] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12038] [wake] on_resume file_share
+[zvp 12040] [wake] on_resume lut
+[zvp 12044] [wake] on_resume color_cal
+[zvp 12049] [wake] on_resume done
+[zvp 12056] [wake] lut restore begin hold=1
+[zvp 12060] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 14739] 开机看门狗已解除: 插件已稳定运行 5123ms
+[zvp 15060] [wake] preview retry begin left=6
+[zvp 15078] [wake] preview retry end rc=0
+[zvp 16571] [wake] sound rebuild begin (boottime)
+[zvp 16578] [wake] sound rebuild end prepared=0
+[zvp 75593] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 75597] [wake] on_resume file_share
+[zvp 75600] [wake] on_resume lut
+[zvp 75603] [wake] on_resume color_cal
+[zvp 75619] [wake] on_resume done
+[zvp 75628] [wake] lut restore begin hold=1
+[zvp 75633] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 80334] [wake] preview retry begin left=6
+[zvp 80341] [wake] preview retry end rc=-1
+[zvp 81834] [wake] preview retry begin left=5
+[zvp 81844] [wake] preview retry end rc=0
+[zvp 141131] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 141135] [wake] on_resume file_share
+[zvp 141141] [wake] on_resume lut
+[zvp 141144] [wake] on_resume color_cal
+[zvp 141211] [wake] on_resume done
+[zvp 141219] [wake] lut restore begin hold=1
+[zvp 141223] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 142330] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 142335] [wake] on_resume file_share
+[zvp 142338] [wake] on_resume lut
+[zvp 142342] [wake] on_resume color_cal
+[zvp 142353] [wake] on_resume done
+[zvp 142357] [wake] lut restore begin hold=1
+[zvp 142366] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 147049] [wake] preview retry begin left=6
+[zvp 147062] [wake] preview retry end rc=-1
+[zvp 148504] [wake] preview retry begin left=5
+[zvp 148512] [wake] preview retry end rc=0
+[zvp 223596] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 223602] [wake] on_resume file_share
+[zvp 223606] [wake] on_resume lut
+[zvp 223609] [wake] on_resume color_cal
+[zvp 223676] [wake] on_resume done
+[zvp 223684] [wake] lut restore begin hold=1
+[zvp 223687] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 228815] [wake] preview retry begin left=6
+[zvp 228825] [wake] preview retry end rc=0
+[zvp 11178] [fb] syms: view_exec=0x173700c5 mgr_exec=0x6831005 plist_add=0x6f9140f pb=0x1738af17
+[zvp 11495] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12325] [wake] resume(boottime) quiet_until=+3000ms
+[zvp 12331] [wake] on_resume file_share
+[zvp 12336] [wake] on_resume lut
+[zvp 12340] [wake] on_resume color_cal
+[zvp 12350] [wake] on_resume done
+[zvp 12355] [wake] lut restore begin hold=1
+[zvp 12359] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 15126] 开机看门狗已解除: 插件已稳定运行 5306ms
+[zvp 15500] [wake] preview retry begin left=6
+[zvp 15516] [wake] preview retry end rc=0
+[zvp 16827] [wake] sound rebuild begin (boottime)
+[zvp 16837] [wake] sound rebuild end prepared=0
+[zvp 4173151] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 4173154] [wake] on_resume file_share
+[zvp 4173157] [wake] on_resume lut
+[zvp 4173160] [wake] on_resume color_cal
+[zvp 4173172] [wake] on_resume done
+[zvp 4173175] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 4173178] [wake] on_resume file_share
+[zvp 4173181] [wake] on_resume lut
+[zvp 4173185] [wake] on_resume color_cal
+[zvp 4173193] [wake] on_resume done
+[zvp 4173200] [wake] lut restore begin hold=1
+[zvp 4173205] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 4176186] [wake] preview retry begin left=6
+[zvp 4176241] [wake] preview retry end rc=-1
+[zvp 4177714] [wake] preview retry begin left=5
+[zvp 4177727] [wake] preview retry end rc=-1
+[zvp 4179229] [wake] preview retry begin left=4
+[zvp 4179237] [wake] preview retry end rc=0
+[zvp 4667853] [wake] resume(power_key) quiet_until=+3000ms
+[zvp 4667856] [wake] on_resume file_share
+[zvp 4667859] [wake] on_resume lut
+[zvp 4667862] [wake] on_resume color_cal
+[zvp 4667930] [wake] on_resume done
+[zvp 4667933] [wake] resume(ui_gap) quiet_until=+3000ms
+[zvp 4667936] [wake] on_resume file_share
+[zvp 4667939] [wake] on_resume lut
+[zvp 4667942] [wake] on_resume color_cal
+[zvp 4667946] [wake] on_resume done
+[zvp 4667953] [wake] lut restore begin hold=1
+[zvp 4667958] [wake] lut restore end rc=-11 kernel_ok=1 preview=-11
+[zvp 4671075] [wake] preview retry begin left=6
+[zvp 4671094] [wake] preview retry end rc=-1
+[zvp 4672711] [wake] preview retry begin left=5
+[zvp 4672716] [wake] preview retry end rc=-1
+[zvp 4674221] [wake] preview retry begin left=4
+[zvp 4674231] [wake] preview retry end rc=0
+[zvp 9876] [craw_boot] build=v62
+[zvp 10840] [fb] syms: view_exec=0x174c30c5 mgr_exec=0x6791005 plist_add=0x6ef140f pb=0x174ddf17
+[zvp 11203] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 11381] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 11821] [usb_rec] worker thread started
+[zvp 12182] [wake] resume(boottime) quiet_until=+2500ms
+[zvp 12191] [wake] on_resume craw
+[zvp 12194] [wake] on_resume file_share
+[zvp 12198] [wake] on_resume lut
+[zvp 12201] [wake] on_resume color_cal
+[zvp 12207] [wake] on_resume done
+[zvp 14769] [wake] lut restore begin hold=0
+[zvp 14778] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 14857] 开机看门狗已解除: 插件已稳定运行 5016ms
+[zvp 15211] [wake] cal restore begin (boottime)
+[zvp 15214] [wake] cal restore end rc=0 reapply=0 src=16
+[zvp 16242] [wake] sound rebuild begin (boottime)
+[zvp 16249] sound 唤醒热重构: reason=boottime adf_sys=12 old=1 cleared=0 reprepare=0 slot=0x2d prepared=0 err=0 ipc=0
+[zvp 16253] [wake] sound rebuild end prepared=0
+[zvp 16375] [usb_rec] libptp.so hooked @ base=0x0c3a1000 (getbuf=0xd009d11 recv=0xd009e05 send=0xd009da5 close=0xd009cd1)
+[zvp 215554] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 215559] [wake] on_resume craw
+[zvp 215564] [wake] on_resume file_share
+[zvp 215569] [wake] on_resume lut
+[zvp 215573] [wake] on_resume color_cal
+[zvp 215580] [wake] on_resume done
+[zvp 215585] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 215589] [wake] on_resume craw
+[zvp 215593] [wake] on_resume file_share
+[zvp 215598] [wake] on_resume lut
+[zvp 215603] [wake] on_resume color_cal
+[zvp 215609] [wake] on_resume done
+[zvp 218103] [wake] lut restore begin hold=0
+[zvp 218115] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 218401] [wake] cal restore begin (ui_gap)
+[zvp 218476] [wake] cal restore end rc=1 reapply=1 src=16
+[zvp 218485] [cal] 休眠/息屏唤醒(ui_gap)检测到重置，已重刷源模板 (#1 src=16)
+[zvp 404600] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 404604] [wake] on_resume craw
+[zvp 404607] [wake] on_resume file_share
+[zvp 404610] [wake] on_resume lut
+[zvp 404620] [wake] on_resume color_cal
+[zvp 404623] [wake] on_resume done
+[zvp 404626] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 404629] [wake] on_resume craw
+[zvp 404632] [wake] on_resume file_share
+[zvp 404634] [wake] on_resume lut
+[zvp 404638] [wake] on_resume color_cal
+[zvp 404641] [wake] on_resume done
+[zvp 407472] [wake] lut restore begin hold=0
+[zvp 407480] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 407485] [wake] lut restore end rc=-1 kernel_ok=1 preview=-1
+[zvp 407496] [wake] cal restore begin (ui_gap)
+[zvp 407577] [wake] cal restore end rc=1 reapply=2 src=16
+[zvp 407582] [cal] 休眠/息屏唤醒(ui_gap)检测到重置，已重刷源模板 (#2 src=16)
+[zvp 409013] [wake] preview retry begin left=6
+[zvp 409018] [wake] preview retry end rc=-1
+[zvp 410500] [wake] preview retry begin left=5
+[zvp 410508] [wake] preview retry end rc=0
+[zvp 450539] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 450543] [wake] on_resume craw
+[zvp 450546] [wake] on_resume file_share
+[zvp 450550] [wake] on_resume lut
+[zvp 450554] [wake] on_resume color_cal
+[zvp 450557] [wake] on_resume done
+[zvp 453056] [wake] lut restore begin hold=0
+[zvp 453060] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 453063] [wake] lut restore end rc=-1 kernel_ok=1 preview=-1
+[zvp 453323] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 453327] [wake] on_resume craw
+[zvp 453331] [wake] on_resume file_share
+[zvp 453336] [wake] on_resume lut
+[zvp 453339] [wake] on_resume color_cal
+[zvp 453342] [wake] on_resume done
+[zvp 453550] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 453554] [wake] on_resume craw
+[zvp 453557] [wake] on_resume file_share
+[zvp 453560] [wake] on_resume lut
+[zvp 453563] [wake] on_resume color_cal
+[zvp 453566] [wake] on_resume done
+[zvp 456334] [wake] lut restore begin hold=0
+[zvp 456345] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 456360] [wake] lut restore end rc=-1 kernel_ok=1 preview=-1
+[zvp 456368] [wake] cal restore begin (power_key)
+[zvp 456451] [wake] cal restore end rc=1 reapply=3 src=16
+[zvp 456464] [cal] 休眠/息屏唤醒(power_key)检测到重置，已重刷源模板 (#3 src=16)
+[zvp 457884] [wake] preview retry begin left=6
+[zvp 457891] [wake] preview retry end rc=-1
+[zvp 459389] [wake] preview retry begin left=5
+[zvp 459404] [wake] preview retry end rc=0
+[zvp 10395] [craw_boot] build=v62
+[zvp 11584] [fb] syms: view_exec=0x1770b0c5 mgr_exec=0x6797005 plist_add=0x6ef740f pb=0x17725f17
+[zvp 11744] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 11932] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12393] [usb_rec] worker thread started
+[zvp 12733] [wake] resume(boottime) quiet_until=+2500ms
+[zvp 12737] [wake] on_resume craw
+[zvp 12740] [wake] on_resume file_share
+[zvp 12744] [wake] on_resume lut
+[zvp 12750] [wake] on_resume color_cal
+[zvp 12754] [wake] on_resume done
+[zvp 15580] 开机看门狗已解除: 插件已稳定运行 5472ms
+[zvp 15613] [wake] lut restore begin hold=0
+[zvp 15621] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 15628] [wake] cal restore begin (boottime)
+[zvp 15634] [wake] cal restore end rc=0 reapply=0 src=16
+[zvp 16743] [wake] sound rebuild begin (boottime)
+[zvp 16753] sound 唤醒热重构: reason=boottime adf_sys=12 old=1 cleared=0 reprepare=0 slot=0x2d prepared=0 err=0 ipc=0
+[zvp 16760] [wake] sound rebuild end prepared=0
+[zvp 10239] [craw_boot] build=v62
+[zvp 11482] [fb] syms: view_exec=0x1709f0c5 mgr_exec=0x66fc005 plist_add=0x6e5c40f pb=0x170b9f17
+[zvp 11624] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 11800] zve10plugin UI主线程激活成功: tid=414 c1_key=0x150102a0 canvas=1
+[zvp 12268] [usb_rec] worker thread started
+[zvp 12679] [wake] resume(boottime) quiet_until=+2500ms
+[zvp 12687] [wake] on_resume craw
+[zvp 12692] [wake] on_resume file_share
+[zvp 12697] [wake] on_resume lut
+[zvp 12700] [wake] on_resume color_cal
+[zvp 12704] [wake] on_resume done
+[zvp 15439] 开机看门狗已解除: 插件已稳定运行 5453ms
+[zvp 15473] [wake] lut restore begin hold=0
+[zvp 15483] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 15557] [wake] cal restore begin (boottime)
+[zvp 15563] [wake] cal restore end rc=0 reapply=0 src=16
+[zvp 16713] [wake] sound rebuild begin (boottime)
+[zvp 16719] sound 唤醒热重构: reason=boottime adf_sys=12 old=1 cleared=0 reprepare=0 slot=0x2d prepared=0 err=0 ipc=0
+[zvp 16726] [wake] sound rebuild end prepared=0
+[zvp 306218] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 306222] [wake] on_resume craw
+[zvp 306229] [wake] on_resume file_share
+[zvp 306241] [wake] on_resume lut
+[zvp 306244] [wake] on_resume color_cal
+[zvp 306251] [wake] on_resume done
+[zvp 306254] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 306259] [wake] on_resume craw
+[zvp 306263] [wake] on_resume file_share
+[zvp 306269] [wake] on_resume lut
+[zvp 306272] [wake] on_resume color_cal
+[zvp 306277] [wake] on_resume done
+[zvp 308786] [wake] lut restore begin hold=0
+[zvp 308807] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 309096] [wake] cal restore begin (ui_gap)
+[zvp 309162] [wake] cal restore end rc=1 reapply=1 src=16
+[zvp 309169] [cal] 休眠/息屏唤醒(ui_gap)检测到重置，已重刷源模板 (#1 src=16)
+[zvp 495215] [fb] startStillCaptureBT(mid=15,7,act=4) native_rc=0 rc=0
+[zvp 496750] [fb] stopCapture(mid=15,8,act=4) native_rc=0 rc=0
+[zvp 764251] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 764259] [wake] on_resume craw
+[zvp 764265] [wake] on_resume file_share
+[zvp 764269] [wake] on_resume lut
+[zvp 764273] [wake] on_resume color_cal
+[zvp 764276] [wake] on_resume done
+[zvp 775374] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 775380] [wake] on_resume craw
+[zvp 775384] [wake] on_resume file_share
+[zvp 775391] [wake] on_resume lut
+[zvp 775395] [wake] on_resume color_cal
+[zvp 775402] [wake] on_resume done
+[zvp 775405] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 775410] [wake] on_resume craw
+[zvp 775413] [wake] on_resume file_share
+[zvp 775417] [wake] on_resume lut
+[zvp 775423] [wake] on_resume color_cal
+[zvp 775427] [wake] on_resume done
+[zvp 777929] [wake] lut restore begin hold=0
+[zvp 777947] [wake] lut restore end rc=0 kernel_ok=1 preview=0
+[zvp 778213] [wake] cal restore begin (ui_gap)
+[zvp 778285] [wake] cal restore end rc=1 reapply=2 src=16
+[zvp 778290] [cal] 休眠/息屏唤醒(ui_gap)检测到重置，已重刷源模板 (#2 src=16)
+[zvp 809571] [fb] start requested
+[zvp 809577] [fb] tick enter st=PRECHECK elapsed=0 shots=0/10
+[zvp 809587] [fb] precheck: pb=0 elec=1 fx10=180 fmode=2(v=1) fdist=242 mfbar=0
+[zvp 809592] [fb] setFocusMode(11,14) mode=1 native_rc=0 rc=0
+[zvp 809595] [fb] switch MF sent (orig=2)
+[zvp 809751] [fb] tick enter st=SWITCH_MF elapsed=184 shots=0/10
+[zvp 810029] [fb] after MF wait (454ms): mf=1 fmode=1(v=1) fdist=5535 mfbar=0
+[zvp 810035] [fb] auto bracket: base=5535 inc=5(spd=3 rep=1) order=0 -> 10 shots
+[zvp 810052] [fb] tick enter st=STEP_START elapsed=31 shots=0/10
+[zvp 810071] [fb] tick enter st=SHOOT_S1 elapsed=20 shots=0/10
+[zvp 810080] [fb] shoot_s1 enter mode=1 shot=1/10
+[zvp 810086] [fb] modelS1 precheck mid=15 capStatus=0(ok=1)
+[zvp 810091] [fb] shoot 1/10 S1 ok (w=3 e=6) -> SHOOT_S2
+[zvp 810106] [fb] tick enter st=SHOOT_S2 elapsed=35 shots=0/10
+[zvp 810351] [fb] startStillCaptureBT(mid=15,7,act=4) native_rc=0 rc=0
+[zvp 810366] [fb] tick enter st=SHOOT_ARM elapsed=15 shots=0/10
+[zvp 810489] [fb] arm: exposure accepted +138ms (e=6->8)
+[zvp 810499] [fb] tick enter st=SHOOT_REL elapsed=10 shots=0/10
+[zvp 810714] [fb] stopCapture(mid=15,8,act=4) native_rc=0 rc=0
+[zvp 810728] [fb] tick enter st=WAIT_CAPTURE elapsed=20 shots=0/10
+[zvp 811483] [fb] shot 1/10 done (write)
+[zvp 811487] [fb] auto next shot=2 cur=5535 rep=1
+[zvp 811627] [fb] tick enter st=STEP_START elapsed=144 shots=1/10
+[zvp 812308] [fb] auto drive shot=2 dir=0 spd=3 left=0
+[zvp 812313] [fb] drive pre: shot=2 fmode=1(v=1) fdist=5535(v=1) dir=0 spd=3 gap=280ms
+[zvp 812319] [fb] FocusDrive(11,25) dir=1 spd=3 step=5 rep=1 native_rc=0 rc=0
+[zvp 812331] [fb] tick enter st=STEP_STOP elapsed=29 shots=1/10
+[zvp 812599] [fb] after step_wait dir=0 planned=10 -> fmode=1 fdist=5535 mfbar=0
+[zvp 812604] [fb] step focus: fdist=5535(+0,v=1) mfbar=0(+0,v=0) NO_MOVE
+[zvp 812637] [fb] tick enter st=SETTLE elapsed=39 shots=1/10
+[zvp 812988] [fb] drive result: pre=5535 post=5535 delta=0 fmode=1 spd=3 retry=0 stall=0
+[zvp 812993] [fb] zero movement (spd>=2) -> retry drive once
+[zvp 813039] [fb] tick enter st=STEP_START elapsed=52 shots=1/10
+[zvp 813047] [fb] auto drive shot=2 dir=0 spd=3 left=0
+[zvp 813055] [fb] drive pre: shot=2 fmode=1(v=1) fdist=5535(v=1) dir=0 spd=3 gap=280ms
+[zvp 813062] [fb] FocusDrive(11,25) dir=1 spd=3 step=5 rep=1 native_rc=0 rc=0
+[zvp 813076] [fb] tick enter st=STEP_STOP elapsed=37 shots=1/10
+[zvp 813323] [fb] after step_wait dir=0 planned=10 -> fmode=1 fdist=5535 mfbar=0
+[zvp 813328] [fb] step focus: fdist=5535(+0,v=1) mfbar=0(+0,v=0) NO_MOVE
+[zvp 813345] [fb] tick enter st=SETTLE elapsed=22 shots=1/10
+[zvp 813634] [fb] drive result: pre=5535 post=5535 delta=0 fmode=1 spd=3 retry=1 stall=1
+[zvp 813644] [fb] setFocusMode(11,14) mode=2 native_rc=0 rc=0
+[zvp 813651] [fb] cleanup: restore fmode=2 rc=0
+[zvp 813656] [fb] focus stalled (spd>=2), finishing cleanly
+[zvp 1261626] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 1261630] [wake] on_resume craw
+[zvp 1261633] [wake] on_resume file_share
+[zvp 1261640] [wake] on_resume lut
+[zvp 1261644] [wake] on_resume color_cal
+[zvp 1261647] [wake] on_resume done
+[zvp 1261650] [wake] resume(ui_gap) quiet_until=+2500ms
+[zvp 1261653] [wake] on_resume craw
+[zvp 1261656] [wake] on_resume file_share
+[zvp 1261660] [wake] on_resume lut
+[zvp 1261664] [wake] on_resume color_cal
+[zvp 1261666] [wake] on_resume done
+[zvp 1264676] [wake] lut restore begin hold=0
+[zvp 1264685] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 1264688] [wake] lut restore end rc=-1 kernel_ok=1 preview=-1
+[zvp 1264697] [wake] cal restore begin (ui_gap)
+[zvp 1264769] [wake] cal restore end rc=1 reapply=3 src=16
+[zvp 1264778] [cal] 休眠/息屏唤醒(ui_gap)检测到重置，已重刷源模板 (#3 src=16)
+[zvp 1266515] [wake] preview retry begin left=6
+[zvp 1266521] [wake] preview retry end rc=-1
+[zvp 1268027] [wake] preview retry begin left=5
+[zvp 1268042] [wake] preview retry end rc=0
+[zvp 1322773] [wake] resume(power_key) quiet_until=+2500ms
+[zvp 1322777] [wake] on_resume craw
+[zvp 1322780] [wake] on_resume file_share
+[zvp 1322784] [wake] on_resume lut
+[zvp 1322792] [wake] on_resume color_cal
+[zvp 1322796] [wake] on_resume done
+[zvp 1325722] [wake] lut restore begin hold=0
+[zvp 1325738] [lut] preview get_stock failed rc=-1 style=0 sharp=0
+[zvp 1325747] [wake] lut restore end rc=-1 kernel_ok=1 preview=-1
+[zvp 1325752] [wake] cal restore begin (power_key)
+[zvp 1325825] [wake] cal restore end rc=1 reapply=4 src=16
+[zvp 1325830] [cal] 休眠/息屏唤醒(power_key)检测到重置，已重刷源模板 (#4 src=16)
+[zvp 1327220] [wake] preview retry begin left=6
+[zvp 1327225] [wake] preview retry end rc=-1
+[zvp 1328737] [wake] preview retry begin left=5
+[zvp 1328745] [wake] preview retry end rc=0
+[zvp 1330898] [usb_rec] libptp.so hooked @ base=0x0fa63000 (getbuf=0x11797d11 recv=0x11797e05 send=0x11797da5 close=0x11797cd1)
