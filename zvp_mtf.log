@@ -1,0 +1,19 @@
+[11775] [mtf] 原厂菜单/Fn/回放触控激活成功: libObj=0x65bb000 view2=0x169d6000 caution=0x17826000 view4=0x0
+[54382] [mtf] pViewManager resolved: sym=0x7a4d1d4 vm=0x19900a38 cnt=43
+[54389] [mtf] vm_snap[pb_ok] lib=0x65bb000 view2=0x169d6000 vm=0x19900a38 cnt=43 ent=0x19905b78 stk=0x19905e38 exp=0x1757c8a8
+[54395] [mtf]  slot[14]: e=(w=0x199b58c0 v=0x1757c8a8 id=0xbd in=0xbd iv=0x0) s=(w=0x199b58c0 v=0x1757c8a8 id=0xbd in=0xbd iv=0x0)
+[54400] [mtf]  slot[7]: e=(w=0x1439af08 v=0x1757df38 id=0xc3 in=0xc3 iv=0x0) s=(w=0x1439af08 v=0x1757df38 id=0xc3 in=0xc3 iv=0x0)
+[54407] [mtf]  slot[6]: e=(w=0x143996b0 v=0x17583ee8 id=0xa4 in=0xa4 iv=0x0) s=(w=0x143996b0 v=0x17583ee8 id=0xa4 in=0xa4 iv=0x0)
+[54412] [mtf]  slot[5]: e=(w=0x1438ad58 v=0x175820d0 id=0xa2 in=0xa2 iv=0x0) s=(w=0x1438ad58 v=0x175820d0 id=0xa2 in=0xa2 iv=0x0)
+[54418] [mtf]  slot[4]: e=(w=0x199567f0 v=0x17581f20 id=0xa1 in=0xa1 iv=0x0) s=(w=0x199567f0 v=0x17581f20 id=0xa1 in=0xa1 iv=0x0)
+[54422] [mtf]  slot[3]: e=(w=0x19956668 v=0x17582c50 id=0xa3 in=0xa3 iv=0x0) s=(w=0x19956668 v=0x17582c50 id=0xa3 in=0xa3 iv=0x0)
+[54426] [mtf]  layer_mgr=0x9df4b08 layers_arr=0x199013c0 num_layers=4
+[54429] [mtf]  layer[3]: node=0x19906d80 cur_idx=-1 OUT_OF_RANGE cnt=43
+[54437] [mtf]  layer[2]: node=0x19906950 cur_idx=-1 OUT_OF_RANGE cnt=43
+[54440] [mtf]  layer[1]->slot[14]: w=0x199b58c0 v=0x1757c8a8 st=1 in=0xbd iv=0x0 ist=0
+[54446] [mtf]  layer[0]: node=0x199060f0 cur_idx=-1 OUT_OF_RANGE cnt=43
+[54449] [mtf] pb_vis path=layer miss=0 top=1
+[55538] [mtf] pb_recover by=pbBase pbBase=16 menu=0 caution=0 pbopen=1 alive=1
+[348410] [mtf] pb_vis path=layer miss=0 top=1
+[349842] [mtf] pb_recover by=pbBase pbBase=16 menu=0 caution=0 pbopen=1 alive=1
+[446962] [mtf] pb_vis path=layer miss=0 top=1
