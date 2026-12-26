@@ -1,0 +1,181 @@
+UDIF: suspend start: hdmi
+[   60.939971] UDIF: suspend end:   hdmi
+[   60.939997] UDIF: suspend start: buspwr
+[   60.940020] UDIF: suspend end:   buspwr
+[   60.940041] UDIF: suspend start: usb_darwin
+[   60.940229] UDIF: suspend end:   usb_darwin
+[   60.940254] UDIF: suspend start: liro
+[   60.940281] [LIRO]: entry_suspend:635c6068(0)
+[   61.005131] [LIRO]: liro suspend complete!
+[   61.005154] UDIF: suspend end:   liro
+[   61.005182] UDIF: suspend start: dma330
+[   61.005242] UDIF: suspend end:   dma330
+[   61.005264] UDIF: suspend start: mmc_drv
+[   61.005294] mmc_hwip_system_off START
+[   61.095510] err 0x0
+[   61.095524] mmc_hwip_system_off END
+[   61.095654] UDIF: suspend end:   mmc_drv
+[   61.095680] UDIF: suspend start: ms_drv
+[   61.095771] UDIF: suspend end:   ms_drv
+[   61.095794] UDIF: suspend start: mcmn_drv
+[   61.095854] UDIF: suspend end:   mcmn_drv
+[   61.095878] UDIF: suspend start: compass_rsrc1.0
+[   61.095906] UDIF: suspend end:   compass_rsrc1.0
+[   61.095929] UDIF: suspend start: mag
+[   61.096007] UDIF: suspend end:   mag
+[   61.096030] UDIF: suspend start: accel
+[   61.096111] UDIF: suspend end:   accel
+[   61.096135] UDIF: suspend start: grm_ma
+[   61.096157] UDIF: suspend end:   grm_ma
+[   61.096179] UDIF: suspend start: UPM
+[   61.096415] UDIF: suspend end:   UPM
+[   61.096438] UDIF: suspend start: dmm
+[   61.096860] UDIF: suspend end:   dmm
+[   61.096883] UDIF: suspend start: kikilog
+[   61.096905] UDIF: suspend end:   kikilog
+[   61.096927] UDIF: suspend start: usbprtm
+[   61.096986] UDIF: suspend end:   usbprtm
+[   61.097009] UDIF: suspend start: stream2
+[   61.097031] UDIF: suspend end:   stream2
+[   61.097053] UDIF: suspend start: stream
+[   61.097075] UDIF: suspend end:   stream
+[   61.097096] UDIF: suspend start: sircs
+[   61.097131] UDIF: suspend end:   sircs
+[   61.097152] UDIF: suspend start: i2c_uipc
+[   61.097177] UDIF: suspend end:   i2c_uipc
+[   61.097199] UDIF: suspend start: indctr
+[   61.097284] UDIF: suspend end:   indctr
+[   61.097307] UDIF: suspend start: udate
+[   61.097353] UDIF: suspend end:   udate
+[   61.097375] UDIF: suspend start: input
+[   61.097413] UDIF: suspend end:   input
+[   61.097434] UDIF: suspend start: ulogio
+[   61.097457] UDIF: suspend end:   ulogio
+[   61.097478] UDIF: suspend start: backup
+[   61.159742] UDIF: suspend end:   backup
+[   61.159776] UDIF: suspend start: utimer
+[   61.159890] UDIF: suspend end:   utimer
+[   61.159914] UDIF: suspend start: uipc
+[   61.159938] UDIF: suspend end:   uipc
+[   61.159959] UDIF: suspend start: utm
+[   61.159980] UDIF: suspend end:   utm
+[   61.160001] UDIF: suspend start: emmc
+[   61.161114] UDIF: suspend end:   emmc
+[   61.161141] UDIF: suspend start: ldec
+[   61.161170] UDIF: suspend end:   ldec
+[   61.161192] UDIF: suspend start: dmac
+[   61.161230] UDIF: suspend end:   dmac
+[   61.161251] UDIF: suspend start: fusb_otg
+[   61.161276] UDIF: suspend end:   fusb_otg
+[   61.161298] UDIF: suspend start: hwtimer
+[   61.161336] UDIF: suspend end:   hwtimer
+[   61.161358] UDIF: suspend start: wdt
+[   61.161379] UDIF: suspend end:   wdt
+[   61.161400] UDIF: suspend start: gpio
+[   61.161461] UDIF: suspend end:   gpio
+[   61.161483] UDIF: suspend end:   unified drivers
+[   61.162014] PM: late suspend of devices complete after 0.496 msecs
+[   61.162359] Disabling non-boot CPUs ...
+[   61.163503] CPU1: shutdown
+[   61.163520] CPU1: shutdown
+[   61.166053] CPU2: shutdown
+[   61.166070] CPU2: shutdown
+[   61.180754] CPU3: shutdown
+[   61.180772] CPU3: shutdown
+[    0.119817] PM: Low-level resume complete.
+[    0.119993] Enabling non-boot CPUs ...
+[    0.123512] CPU1: Booted secondary processor
+[    0.124224] CPU1 is up
+[    0.127336] CPU2: Booted secondary processor
+[    0.127942] CPU2 is up
+[    0.131295] CPU3: Booted secondary processor
+[    0.131926] CPU3 is up
+[    0.131940] PM: Waking up from system sleep.
+[    0.132241] PM: early resume of devices complete after 0.275 msecs
+[    0.132444] UDIF: resume start: unified drivers
+[    0.132472] UDIF: resume start: gpio
+[    0.132533] UDIF: resume end: gpio
+[    0.132555] UDIF: resume start: wdt
+[    0.132576] UDIF: resume end: wdt
+[    0.132596] UDIF: resume start: hwtimer
+[    0.132630] UDIF: resume end: hwtimer
+[    0.132652] UDIF: resume start: fusb_otg
+[    0.133702] UDIF: resume end: fusb_otg
+[    0.133723] UDIF: resume start: dmac
+[    0.133749] UDIF: resume end: dmac
+[    0.133769] UDIF: resume start: ldec
+[    0.133791] UDIF: resume end: ldec
+[    0.133812] UDIF: resume start: emmc
+[    0.133849] eMMC: HS200 mode
+[    0.134736] UDIF: resume end: emmc
+[    0.134762] UDIF: resume start: utm
+[    0.134784] UDIF: resume end: utm
+[    0.134805] UDIF: resume start: uipc
+[    0.134826] UDIF: resume end: uipc
+[    0.134847] UDIF: resume start: utimer
+[    0.135034] system counter: 1326073743[us], sched clock: 135017[us]
+[    0.135053] UDIF: resume end: utimer
+[    0.135075] UDIF: resume start: backup
+[    0.135632] UDIF: resume end: backup
+[    0.135658] UDIF: resume start: ulogio
+[    0.135681] UDIF: resume end: ulogio
+[    0.135702] UDIF: resume start: input
+[    0.135756] UDIF: resume end: input
+[    0.135777] UDIF: resume start: udate
+[    0.135846] UDIF: resume end: udate
+[    0.135868] UDIF: resume start: indctr
+[    0.135893] UDIF: resume end: indctr
+[    0.135915] UDIF: resume start: i2c_uipc
+[    0.135942] UDIF: resume end: i2c_uipc
+[    0.135964] UDIF: resume start: sircs
+[    0.135985] UDIF: resume end: sircs
+[    0.136006] UDIF: resume start: stream
+[    0.136027] UDIF: resume end: stream
+[    0.136048] UDIF: resume start: stream2
+[    0.136069] UDIF: resume end: stream2
+[    0.136091] UDIF: resume start: usbprtm
+[    0.136138] UDIF: resume end: usbprtm
+[    0.136161] UDIF: resume start: kikilog
+[    0.136184] UDIF: resume end: kikilog
+[    0.136205] UDIF: resume start: dmm
+[    0.136228] UDIF: resume end: dmm
+[    0.136249] UDIF: resume start: UPM
+[    0.136715] UDIF: resume end: UPM
+[    0.136739] UDIF: resume start: grm_ma
+[    0.136761] UDIF: resume end: grm_ma
+[    0.136782] UDIF: resume start: accel
+[    0.136849] UDIF: resume end: accel
+[    0.136871] UDIF: resume start: mag
+[    0.136936] UDIF: resume end: mag
+[    0.136958] UDIF: resume start: compass_rsrc1.0
+[    0.136984] UDIF: resume end: compass_rsrc1.0
+[    0.137007] UDIF: resume start: mcmn_drv
+[    0.137049] UDIF: resume end: mcmn_drv
+[    0.137071] UDIF: resume start: ms_drv
+[    0.137312] UDIF: resume end: ms_drv
+[    0.137338] UDIF: resume start: mmc_drv
+[    0.160083] UDIF: resume end: mmc_drv
+[    0.160110] UDIF: resume start: dma330
+[    0.160144] UDIF: resume end: dma330
+[    0.160165] UDIF: resume start: liro
+[    0.160186] [LIRO]: liro resume
+[    0.160208] [LIRO]: entry_resume:635c6078(0) 
+[    0.177676] [LIRO]: liro resume complete
+[    0.177701] UDIF: resume end: liro
+[    0.177725] UDIF: resume start: usb_darwin
+[    0.177806] UDIF: resume end: usb_darwin
+[    0.177830] UDIF: resume start: buspwr
+[    0.177852] UDIF: resume end: buspwr
+[    0.177873] UDIF: resume start: hdmi
+[    0.178890] UDIF: resume end: hdmi
+[    0.178918] UDIF: resume start: cec
+[    0.178946] UDIF: resume end: cec
+[    0.178967] UDIF: resume start: b-250
+[    0.179154] UDIF: resume end: b-250
+[    0.179178] UDIF: resume end:   unified drivers
+[    0.180184] PM: resume of devices complete after 0.915 msecs
+[    0.196293] Restarting tasks ... done.
+[    0.362979] [HW_WRAPPER] UHS2 FuncTable is NULL!! UHS2 unsupported Controller
+[    0.363564] [SD] isUSH2 = 0
+[    0.384330] mmc_mmcp_detect_uhs() hw_id:0x0, card_ocr:0xFF8000
+[   47.757700] fops_se_ioctl_receive(1007) [usbter usbg_ldisc_start][ 67]err=0
